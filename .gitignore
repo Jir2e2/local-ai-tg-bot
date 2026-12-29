@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+
+# Секреты и локальные данные
+.env
+.env.*
+!.env.example
+*.log
+config.json
+
+# Сборка
+build/
+dist/
+
+# Система и редакторы
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
